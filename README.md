@@ -1,24 +1,24 @@
 <p align="center">
-  <img src="public/logo.svg" width="100" alt="Vite React Tailwind Template">
+  <img src="public/logo.svg" width="100" alt="Lights Off">
 </p>
 
 # Lights Off
 
-[![build](https://github.com/remarkablegames/vite-react-tailwind-template/actions/workflows/build.yml/badge.svg)](https://github.com/remarkablegames/vite-react-tailwind-template/actions/workflows/build.yml)
-[![test](https://github.com/remarkablegames/vite-react-tailwind-template/actions/workflows/test.yml/badge.svg)](https://github.com/remarkablegames/vite-react-tailwind-template/actions/workflows/test.yml)
-[![codecov](https://codecov.io/gh/remarkablegames/vite-react-tailwind-template/graph/badge.svg?token=DEr2eVeqdz)](https://codecov.io/gh/remarkablegames/vite-react-tailwind-template)
+[![build](https://github.com/remarkablegames/lights-off/actions/workflows/build.yml/badge.svg)](https://github.com/remarkablegames/lights-off/actions/workflows/build.yml)
+[![test](https://github.com/remarkablegames/lights-off/actions/workflows/test.yml/badge.svg)](https://github.com/remarkablegames/lights-off/actions/workflows/test.yml)
+[![codecov](https://codecov.io/gh/remarkablegames/lights-off/graph/badge.svg?token=DEr2eVeqdz)](https://codecov.io/gh/remarkablegames/lights-off)
 
-⚡ Vite React Tailwind Template
+💡 **Lights Off** is a puzzle game where you turn off every light in the grid, but each move flips its neighbors. This game is inspired by [Lights Out](<https://wikipedia.org/wiki/Lights_Out_(game)>).
 
 Play in your browser:
 
-- [remarkablegames](https://remarkablegames.org/vite-react-tailwind-template/)
+- [remarkablegames](https://remarkablegames.org/lights-off/)
 
 Or download for desktop:
 
-- [Windows](https://github.com/remarkablegames/vite-react-tailwind-template/releases/latest/download/windows.zip)
-- [macOS](https://github.com/remarkablegames/vite-react-tailwind-template/releases/latest/download/macos.zip)
-- [Linux](https://github.com/remarkablegames/vite-react-tailwind-template/releases/latest/download/linux.zip)
+- [Windows](https://github.com/remarkablegames/lights-off/releases/latest/download/windows.zip)
+- [macOS](https://github.com/remarkablegames/lights-off/releases/latest/download/macos.zip)
+- [Linux](https://github.com/remarkablegames/lights-off/releases/latest/download/linux.zip)
 
 ## Prerequisites
 
@@ -33,8 +33,8 @@ brew install nvm
 Clone the repository:
 
 ```sh
-git clone https://github.com/remarkablegames/vite-react-tailwind-template.git
-cd vite-react-tailwind-template
+git clone https://github.com/remarkablegames/lights-off.git
+cd lights-off
 ```
 
 Install the dependencies:
