@@ -18,7 +18,7 @@ export function Cell({ cell, row, col, onClick }: CellProps) {
     <button
       aria-label={`Light ${String(row + 1)}, ${String(col + 1)}`}
       aria-pressed={cell.on}
-      className={`${base} ${cell.on ? on : off}`}
+      className={`${base} cursor-pointer ${cell.on ? on : off}`}
       onClick={() => {
         onClick(row, col);
       }}
