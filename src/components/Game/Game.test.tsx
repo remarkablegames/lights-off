@@ -1,7 +1,9 @@
-import { act, renderHook } from '@testing-library/react';
+import { act, render, renderHook, screen } from '@testing-library/react';
 import { useGame } from 'src/hooks';
 import type { Grid } from 'src/types';
 import { createGrid } from 'src/utils';
+
+import { Game } from '.';
 
 describe('useGame', () => {
   it('starts with a puzzle, zero moves, and playing status', () => {
@@ -86,5 +88,15 @@ describe('useGame', () => {
     expect(result.current.moves).toBe(0);
     expect(result.current.status).toBe('playing');
     expect(result.current.grid).toHaveLength(5);
+  });
+});
+
+describe('Game', () => {
+  it('renders the game', () => {
+    render(<Game />);
+
+    expect(screen.getByRole('heading', { name: 'Lights Off' })).toBeVisible();
+    expect(screen.getAllByRole('button')).toHaveLength(26);
+    expect(screen.getByRole('button', { name: 'New Game' })).toBeVisible();
   });
 });
