@@ -8,7 +8,7 @@ interface GameStatusProps {
 
 export function GameStatus({ moves, status, onNewGame }: GameStatusProps) {
   return (
-    <div className="flex items-center justify-between gap-4">
+    <div className="mt-4 flex items-center justify-between gap-4">
       <div className="text-left">
         <p className="text-slate-400 dark:text-slate-500">Moves</p>
         <p className="text-2xl font-bold">{moves}</p>
