@@ -17,12 +17,12 @@ export function createGrid(): Grid {
   );
 }
 
-export function toggleCell(grid: Grid, row: number, col: number): Grid {
+export function toggleCell(grid: Grid, row: number, column: number): Grid {
   const next = grid.map((rowCells) => rowCells.map((cell) => ({ ...cell })));
 
   for (const [dr, dc] of DIRECTIONS) {
     const r = row + dr;
-    const c = col + dc;
+    const c = column + dc;
     if (r >= 0 && r < SIZE && c >= 0 && c < SIZE) {
       next[r][c].on = !next[r][c].on;
     }
@@ -39,8 +39,8 @@ export function generatePuzzle(): Grid {
   let grid = createGrid();
   for (let move = 0; move < RANDOM_MOVES; move += 1) {
     const row = Math.floor(Math.random() * SIZE);
-    const col = Math.floor(Math.random() * SIZE);
-    grid = toggleCell(grid, row, col);
+    const column = Math.floor(Math.random() * SIZE);
+    grid = toggleCell(grid, row, column);
   }
   return grid;
 }

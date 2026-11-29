@@ -15,7 +15,7 @@ describe('Grid', () => {
     expect(screen.getAllByRole('button')).toHaveLength(4);
   });
 
-  it('calls onCellClick with the clicked cell row and col', async () => {
+  it('calls onCellClick with the clicked cell row and column', async () => {
     const onCellClick = vi.fn();
     const user = userEvent.setup();
     render(<Grid grid={grid} onCellClick={onCellClick} />);

@@ -6,7 +6,7 @@ export interface UseGame {
   grid: Grid;
   moves: number;
   status: GameStatus;
-  handleCellClick: (row: number, col: number) => void;
+  handleCellClick: (row: number, column: number) => void;
   newGame: () => void;
 }
 
@@ -15,11 +15,11 @@ export function useGame(initialGrid?: Grid): UseGame {
   const [moves, setMoves] = useState(0);
   const [status, setStatus] = useState<GameStatus>('playing');
 
-  const handleCellClick = (row: number, col: number) => {
+  const handleCellClick = (row: number, column: number) => {
     if (status === 'won') {
       return;
     }
-    const next = toggleCell(grid, row, col);
+    const next = toggleCell(grid, row, column);
     setGrid(next);
     setMoves((current) => current + 1);
     if (isSolved(next)) {
