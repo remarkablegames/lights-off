@@ -21,6 +21,6 @@ describe('GameStatus', () => {
   it('shows win message when won', () => {
     render(<GameStatus moves={7} status="won" onNewGame={vi.fn()} />);
 
-    expect(screen.getByText(/You win! All the lights are off./)).toBeVisible();
+    expect(screen.getByText(/You win!/)).toBeVisible();
   });
 });

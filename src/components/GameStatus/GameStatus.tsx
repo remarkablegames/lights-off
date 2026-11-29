@@ -8,16 +8,14 @@ interface GameStatusProps {
 
 export function GameStatus({ moves, status, onNewGame }: GameStatusProps) {
   return (
-    <div className="flex flex-col items-center gap-4 sm:flex-row sm:items-center sm:justify-between">
-      <div className="text-center sm:text-left">
+    <div className="flex items-center justify-between gap-4">
+      <div className="text-left">
         <p className="text-slate-400 dark:text-slate-500">Moves</p>
         <p className="text-2xl font-bold">{moves}</p>
       </div>
       {status === 'won' && (
-        <div className="text-center sm:text-left">
-          <p className="font-bold text-green-400 dark:text-green-400">
-            You win! All the lights are off.
-          </p>
+        <div className="font-bold text-green-400 dark:text-green-400">
+          🎉 You win!
         </div>
       )}
       <button
