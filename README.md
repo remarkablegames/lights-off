@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/logo.svg" width="100" alt="Lights Off">
+  <img src="public/logo.svg" width="150" alt="Lights Off">
 </p>
 
 # Lights Off
