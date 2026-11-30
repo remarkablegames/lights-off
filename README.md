@@ -20,6 +20,20 @@ Or download for desktop:
 - [macOS](https://github.com/remarkablegames/lights-off/releases/latest/download/macos.zip)
 - [Linux](https://github.com/remarkablegames/lights-off/releases/latest/download/linux.zip)
 
+## How to Play
+
+Click any light to toggle it and its plus-shaped neighbors (up, down, left, right). The goal is to turn off every light in the grid. Each click counts as one move. When all lights are off, you win!
+
+## Features
+
+- 5x5 grid of clickable lights
+- Each move toggles the clicked light plus its adjacent neighbors
+- Move counter to track your progress
+- Win state with a confirmation message
+- "New Game" button to start a fresh puzzle
+- Light/dark mode support
+- Responsive layout for mobile, tablet, and desktop
+
 ## Prerequisites
 
 [nvm](https://github.com/nvm-sh/nvm#installing-and-updating):
