@@ -12,6 +12,8 @@
 
 Play in your browser:
 
+- [Wavedash](https://wavedash.com/games/lights-off)
+- [itch.io](https://remarkablegames.itch.io/lights-off)
 - [remarkablegames](https://remarkablegames.org/lights-off/)
 
 Or download for desktop:
