@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Lights Off</title>
+  <style>
+    .bg {
+      fill: #f1f5f9;
+    }
+
+    .off {
+      fill: #475569;
+    }
+
+    .on {
+      fill: #eab308;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .bg {
+        fill: #0f172a;
+      }
+
+      .off {
+        fill: #64748b;
+      }
+
+      .on {
+        fill: #facc15;
+      }
+    }
+  </style>
+  <rect class="bg" width="512" height="512" rx="112" />
+  <g class="off">
+    <rect x="32" y="32" width="128" height="128" rx="28" />
+    <rect x="192" y="32" width="128" height="128" rx="28" />
+    <rect x="352" y="32" width="128" height="128" rx="28" />
+    <rect x="32" y="192" width="128" height="128" rx="28" />
+    <rect x="352" y="192" width="128" height="128" rx="28" />
+    <rect x="32" y="352" width="128" height="128" rx="28" />
+    <rect x="192" y="352" width="128" height="128" rx="28" />
+    <rect x="352" y="352" width="128" height="128" rx="28" />
+  </g>
+  <rect class="on" x="192" y="192" width="128" height="128" rx="28" />
+</svg>

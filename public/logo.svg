@@ -1,3 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <text y=".9em" font-size="90">💡</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Lights Off</title>
+  <rect width="512" height="512" rx="112" fill="#0f172a" />
+  <g fill="#64748b">
+    <rect x="32" y="32" width="128" height="128" rx="28" />
+    <rect x="192" y="32" width="128" height="128" rx="28" />
+    <rect x="352" y="32" width="128" height="128" rx="28" />
+    <rect x="32" y="192" width="128" height="128" rx="28" />
+    <rect x="352" y="192" width="128" height="128" rx="28" />
+    <rect x="32" y="352" width="128" height="128" rx="28" />
+    <rect x="192" y="352" width="128" height="128" rx="28" />
+    <rect x="352" y="352" width="128" height="128" rx="28" />
+  </g>
+  <rect x="192" y="192" width="128" height="128" rx="28" fill="#facc15" />
 </svg>
