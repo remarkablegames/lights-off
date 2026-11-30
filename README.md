@@ -6,7 +6,7 @@
 
 [![build](https://github.com/remarkablegames/lights-off/actions/workflows/build.yml/badge.svg)](https://github.com/remarkablegames/lights-off/actions/workflows/build.yml)
 [![test](https://github.com/remarkablegames/lights-off/actions/workflows/test.yml/badge.svg)](https://github.com/remarkablegames/lights-off/actions/workflows/test.yml)
-[![codecov](https://codecov.io/gh/remarkablegames/lights-off/graph/badge.svg?token=DEr2eVeqdz)](https://codecov.io/gh/remarkablegames/lights-off)
+[![codecov](https://codecov.io/gh/remarkablegames/lights-off/graph/badge.svg?token=Nav5N3Ra6k)](https://codecov.io/gh/remarkablegames/lights-off)
 
 💡 **Lights Off** is a puzzle game about turning every light off in the grid, but each move flips its neighbors. This game is inspired by [Lights Out](<https://wikipedia.org/wiki/Lights_Out_(game)>).
 
