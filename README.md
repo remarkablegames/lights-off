@@ -8,7 +8,7 @@
 [![test](https://github.com/remarkablegames/lights-off/actions/workflows/test.yml/badge.svg)](https://github.com/remarkablegames/lights-off/actions/workflows/test.yml)
 [![codecov](https://codecov.io/gh/remarkablegames/lights-off/graph/badge.svg?token=DEr2eVeqdz)](https://codecov.io/gh/remarkablegames/lights-off)
 
-💡 **Lights Off** is a puzzle game where you turn off every light in the grid, but each move flips its neighbors. This game is inspired by [Lights Out](<https://wikipedia.org/wiki/Lights_Out_(game)>).
+💡 **Lights Off** is a puzzle game about turning every light off in the grid, but each move flips its neighbors. This game is inspired by [Lights Out](<https://wikipedia.org/wiki/Lights_Out_(game)>).
 
 Play in your browser:
 
