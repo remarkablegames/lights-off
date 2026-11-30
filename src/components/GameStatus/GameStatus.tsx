@@ -1,4 +1,6 @@
+import { useEffect } from 'react';
 import type { GameStatus } from 'src/types';
+import { notification, success, type } from 'websfx';
 
 interface GameStatusProps {
   moves: number;
@@ -7,6 +9,12 @@ interface GameStatusProps {
 }
 
 export function GameStatus({ moves, status, onNewGame }: GameStatusProps) {
+  useEffect(() => {
+    if (status === 'won') {
+      success();
+    }
+  }, [status]);
+
   return (
     <div className="mt-4 flex items-center justify-between gap-4">
       <div className="text-left">
@@ -18,7 +26,13 @@ export function GameStatus({ moves, status, onNewGame }: GameStatusProps) {
       )}
       <button
         className="cursor-pointer rounded-lg border border-blue-600 bg-blue-600 px-4 py-2 font-medium text-white shadow-[0_0_12px_rgba(82,107,255,0.5)] hover:bg-blue-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 active:bg-blue-700 dark:border-blue-500"
-        onClick={onNewGame}
+        onMouseEnter={() => {
+          type();
+        }}
+        onClick={() => {
+          notification();
+          onNewGame();
+        }}
         type="button"
       >
         New Game

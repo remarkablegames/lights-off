@@ -1,4 +1,5 @@
 import type { Cell } from 'src/types';
+import { select, type } from 'websfx';
 
 interface CellProps {
   cell: Cell;
@@ -19,7 +20,11 @@ export function Cell({ cell, row, column, onClick }: CellProps) {
       aria-label={`Light ${String(row + 1)}, ${String(column + 1)}`}
       aria-pressed={cell.on}
       className={`${base} cursor-pointer ${cell.on ? on : off}`}
+      onMouseEnter={() => {
+        type();
+      }}
       onClick={() => {
+        select();
         onClick(row, column);
       }}
       type="button"

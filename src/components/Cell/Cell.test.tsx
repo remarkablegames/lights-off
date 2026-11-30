@@ -29,4 +29,12 @@ describe('Cell', () => {
     await user.click(button);
     expect(onClick).toHaveBeenCalledWith(0, 0);
   });
+
+  it('does not crash on hover', async () => {
+    const user = userEvent.setup();
+    render(<Cell cell={{ on: false }} row={0} column={0} onClick={vi.fn()} />);
+
+    const button = screen.getByRole('button', { name: 'Light 1, 1' });
+    await user.hover(button);
+  });
 });
