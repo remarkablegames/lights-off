@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/remarkablegames/lights-off/compare/v1.0.0...v1.0.1) (2026-12-01)
+
+
+### Continuous Integration
+
+* **github:** set app window width and height to 800 ([43a6bec](https://github.com/remarkablegames/lights-off/commit/43a6beccc48981fe736ff4ff01a533ffb46f0deb))
+
 ## 1.0.0 (2026-11-30)
 
 
